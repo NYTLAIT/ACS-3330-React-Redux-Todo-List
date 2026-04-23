@@ -4,6 +4,7 @@ import './App.css'
 import AddTodo from "./components/AddTodo";
 import TodoList from "./components/TodoList";
 import FilterControls from "./components/FilterControls";
+import SortingControls from "./components/SortingControls";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <h1>Redux To-Do List</h1>
       <AddTodo />
       <FilterControls />
+      <SortingControls />
       <TodoList />
     </div>
   );
